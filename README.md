@@ -1,4 +1,4 @@
-# Titulo  
+Proyecto de Análisis de Datos: Hábitos, Videojuegos y Rendimiento Académico
 **Sub titulo**
 
 **Curso:** Samsung Innovation Campus – Módulo de Python (Ecuador 2026)  
