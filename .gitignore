@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tmp
+
+# Datasets (pueden ser pesados o tener restricciones de uso)
+data/*
+!data/README.md
